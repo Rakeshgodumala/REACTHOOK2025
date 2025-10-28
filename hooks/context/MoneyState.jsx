@@ -10,6 +10,8 @@ const MoneyState = (props) => {
   }
   const [count, setCount] = useState(0);
 
+
+
   
   return (
     <MyContext.Provider value={{ person,money, count }}>

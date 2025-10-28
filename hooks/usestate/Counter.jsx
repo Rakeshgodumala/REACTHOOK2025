@@ -1,4 +1,5 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
+import { useFormState } from 'react-dom';
 
 const Counter = () => {
   // let counter = 0;
@@ -8,10 +9,12 @@ const Counter = () => {
   const [marks, setmarks] = useState(500)
 
   const [name, setname] = useState("arbaaz")
+  
+ 
 
   let  increase = ()=>{
     // counter++;
-    console.log("counter inc:", counter); npm run dev
+    console.log("counter inc:", counter); 
     setcounter(counter + 1)
     setmarks(marks * 2)
     setname("rahul")
@@ -48,7 +51,7 @@ const Counter = () => {
   )
 }
 
-export default Counter
+export default Counter;
 
 
 

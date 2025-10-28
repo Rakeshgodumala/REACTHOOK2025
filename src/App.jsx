@@ -4,12 +4,21 @@ import React from 'react'
 // import Changetxt from '../hooks/usestate/Changetxt'
 // import JsoApi from '../hooks/useeffect/JsoApi'
 // import Demo from '../hooks/usestate/demo'
+// import Example from '../hooks/usestate/Example'
 
+// import Count from '../hooks/usestate/count'
+
+
+
+import FetchJsonapi from '../hooks/useeffect/FetchJsonapi'
 // import FetchApi from '../hooks/useeffect/FetchApi'
 
 
 
 // import BackgroundChange from '../hooks/useLayout/BackgroundChange'
+// import Changebg from '../hooks/useLayout/Changebg'
+
+
 
 // import People from '../hooks/context/propsdrilling/people'
 
@@ -18,19 +27,53 @@ import React from 'react'
 
 
 
+import Reducer from '../hooks/useReducer/Reducer'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// import ApnaContextapi from '../hooks/context/ApnaContextapi'
+// import ApnaContextprop from '../hooks/democontext/ApnaContextprop'
+
+
+
+
+
+
+
+
+
+
+
 const App = () => {
   return (
     <>
      <div>
-            {/* use state hooks***************
-       <Counter></Counter>
-       <Changetxt></Changetxt> */}
+            {/* {/ use state hooks*************** */}
+            {/* <Count></Count> */}
+       {/* <Counter></Counter> */}
+       {/* <Changetxt></Changetxt>  */}
        {/* <Changeitem></Changeitem> */}
        {/* <Demo></Demo> */}
+{/* <Example></Example> */}
 
+{/*
 
-{/* 
        use effect hooks */}
+
+
+       <FetchJsonapi></FetchJsonapi>
+       
  
        {/* <JsoApi></JsoApi> */}
 
@@ -42,6 +85,7 @@ const App = () => {
 
 
        {/* <BackgroundChange></BackgroundChange> */}
+       {/* <Changebg></Changebg> */}
 
 
     {/* <MyProvider>
@@ -55,8 +99,16 @@ const App = () => {
 
 
 {/* <CustomerInformation></CustomerInformation> */}
+{/* 
+<ApnaContextapi></ApnaContextapi>
+<ApnaContextprop></ApnaContextprop> */}
 
 
+
+
+
+
+{/* <Reducer></Reducer> */}
     </div>
     </>
    
