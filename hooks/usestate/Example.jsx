@@ -7,7 +7,7 @@ const Example = () => {
   return (
     <div>
       <h1 style={{ color: "red", backgroundColor: "blue" }}>{head}</h1>
-      <button onClick={() => setHead(name)}>Change Text</button>
+      <button onClick={() => setHead(name )}>Change Text</button>
     </div>
   )
 }

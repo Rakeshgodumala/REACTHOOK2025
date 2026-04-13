@@ -1,16 +1,16 @@
 import React from 'react'
-// import Changeitem from '../hooks/usestate/Changeitem'
+import Changeitem from '../hooks/usestate/Changeitem'
 // import Counter from '../hooks/usestate/Counter'
 // import Changetxt from '../hooks/usestate/Changetxt'
 // import JsoApi from '../hooks/useeffect/JsoApi'
 // import Demo from '../hooks/usestate/demo'
-// import Example from '../hooks/usestate/Example'
+import Example from '../hooks/usestate/Example'
 
 // import Count from '../hooks/usestate/count'
+import Color from '../hooks/usestate/Color'
 
 
-
-import FetchJsonapi from '../hooks/useeffect/FetchJsonapi'
+// import FetchJsonapi from '../hooks/useeffect/FetchJsonapi'
 // import FetchApi from '../hooks/useeffect/FetchApi'
 
 
@@ -27,10 +27,12 @@ import FetchJsonapi from '../hooks/useeffect/FetchJsonapi'
 
 
 
-import Reducer from '../hooks/useReducer/Reducer'
+// import Reducer from '../hooks/useReducer/Reducer'
 
 
 
+
+// import Information from '../hooks/usestate/Information'
 
 
 
@@ -67,12 +69,14 @@ const App = () => {
        {/* <Demo></Demo> */}
 {/* <Example></Example> */}
 
+<Color></Color>
+
 {/*
 
        use effect hooks */}
 
 
-       <FetchJsonapi></FetchJsonapi>
+       {/* <FetchJsonapi></FetchJsonapi> */}
        
  
        {/* <JsoApi></JsoApi> */}
@@ -109,6 +113,18 @@ const App = () => {
 
 
 {/* <Reducer></Reducer> */}
+
+
+
+
+
+
+
+
+
+
+
+
     </div>
     </>
    
